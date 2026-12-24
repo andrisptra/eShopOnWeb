@@ -8,8 +8,8 @@ env:
   RESOURCE-GROUP: rg-eshoponweb-westeurope
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: devops-webapp-westeurope -2675625349
-  WEBAPP-NAME: eshoponweb-webapp-NAME
+  SUBSCRIPTION-ID: 536c15f0-213f-4bac-b248-0659290a2dc8
+  WEBAPP-NAME: devops-webapp-westeurope
 
 jobs:
   #Build, test and publish .net web project in repository
