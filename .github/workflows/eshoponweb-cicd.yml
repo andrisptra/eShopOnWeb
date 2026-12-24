@@ -9,7 +9,7 @@ env:
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 536c15f0-213f-4bac-b248-0659290a2dc8
-  WEBAPP-NAME: devops-webapp-westeurope
+  WEBAPP-NAME: devops-webapp-westeurope -159118961
 
 jobs:
   #Build, test and publish .net web project in repository
